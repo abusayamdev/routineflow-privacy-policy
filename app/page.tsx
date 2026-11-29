@@ -3,23 +3,56 @@ export default function Home() {
     <>
       <header className="hero">
         <div className="heroInner">
-          <p className="eyebrow">BonnaDev · RoutineFlow</p>
-          <h1>Privacy Policy</h1>
-          <p>Learn how RoutineFlow: Daily Planner may collect, use, store, and protect information when you use the app.</p>
+          <div className="brand"><span className="brandMark">R</span><span>RoutineFlow</span></div>
+          <div className="heroCopy">
+            <p className="eyebrow">BonnaDev</p>
+            <h1>Privacy Policy</h1>
+            <p>Learn how RoutineFlow: Daily Planner collects, uses, stores, and protects your information.</p>
+          </div>
         </div>
       </header>
 
       <main className="policyMain">
-        <p className="meta"><strong>App:</strong> RoutineFlow: Daily Planner &nbsp;·&nbsp; <strong>Developer:</strong> BonnaDev &nbsp;·&nbsp; <strong>Last updated:</strong> November 30, 2026</p>
+        <div className="policyLayout">
+          <aside className="tableOfContents" aria-label="Table of contents">
+            <p className="tocLabel">On this page</p>
+            <nav>
+              <a href="#introduction">Introduction</a>
+              <a href="#information">Information We Process</a>
+              <a href="#usage">How We Use Information</a>
+              <a href="#advertising">Advertising &amp; Choices</a>
+              <a href="#payments">Subscriptions &amp; Payments</a>
+              <a href="#security">Storage &amp; Security</a>
+              <a href="#deletion">Account Deletion</a>
+              <a href="#contact">Contact Us</a>
+            </nav>
+          </aside>
 
         <article className="content">
+          <div className="policyMeta">
+            <div>
+              <span>App</span>
+              <strong>RoutineFlow: Daily Planner</strong>
+            </div>
+            <div>
+              <span>Developer</span>
+              <strong>BonnaDev</strong>
+            </div>
+            <div>
+              <span>Last updated</span>
+              <strong>November 30, 2026</strong>
+            </div>
+          </div>
+
+          <div id="introduction" className="sectionAnchor">
           <section>
             <h2>1. Introduction</h2>
             <p>This Privacy Policy explains how RoutineFlow: Daily Planner (&quot;RoutineFlow&quot;, &quot;we&quot;, &quot;our&quot;, or &quot;us&quot;) handles information when you use the app. RoutineFlow is designed to help users organize daily routines, tasks, habits, goals, and productivity activities.</p>
             <p>By using RoutineFlow, you acknowledge this policy. If you do not agree with it, please stop using the app.</p>
           </section>
+          </div>
 
-          <section>
+          <section id="information">
             <h2>2. Information We May Process</h2>
             <p>Depending on the features you use and the services enabled in the released version, RoutineFlow may process the following categories:</p>
             <ul>
@@ -36,24 +69,24 @@ export default function Home() {
             <p>Some categories above may not apply to your installed version. The final policy must describe only the data actually processed.</p>
           </section>
 
-          <section>
+          <section id="usage">
             <h2>3. How We Use Information</h2>
             <p>Information may be used to provide app features, save and display your routines and progress, schedule reminders, enable backup or synchronization when available, manage Premium subscriptions, display advertisements in the free version if enabled, respond to support requests, maintain security, and diagnose technical problems.</p>
           </section>
 
-          <section>
+          <section id="advertising">
             <h2>4. Advertising and Privacy Choices</h2>
             <p>If the released version displays ads, advertising partners may process information such as advertising identifiers, device information, and ad interaction data to deliver, measure, and help prevent invalid advertising activity. The specific partners and available privacy controls must be identified here before publication.</p>
             <p>Premium may provide an ad-free experience if that benefit is included in the active subscription offer. Removing ads does not necessarily disable other app services or analytics.</p>
           </section>
 
-          <section>
+          <section id="payments">
             <h2>5. Premium Subscription and Payments</h2>
             <p>RoutineFlow may offer auto-renewing monthly or yearly Premium subscriptions. Purchases are processed through Google Play or the applicable app store. The store manages payment credentials, billing, renewals, cancellations, and refunds under its own terms and policies.</p>
             <p>RoutineFlow may receive subscription-related information, such as purchase status, product identifier, transaction reference, and subscription validity, to provide Premium features.</p>
           </section>
 
-          <section>
+          <section id="security">
             <h2>6. Service Providers and Sharing</h2>
             <p>We do not sell your personal information. Information may be processed by service providers that support app functions, such as authentication, cloud storage, backup, subscription validation, advertising, or diagnostics, but only where those services are actually integrated.</p>
             <p>Information may also be disclosed where required by law, to protect users or the service, or in connection with a legitimate business transfer.</p>
@@ -69,7 +102,7 @@ export default function Home() {
             <p>Information is retained for as long as needed to provide the relevant features, meet legal obligations, resolve disputes, and enforce agreements.</p>
           </section>
 
-          <section>
+          <section id="deletion">
             <h2>9. Account and Data Deletion</h2>
             <p>If RoutineFlow supports account creation, users must be able to request deletion of their account and associated data.</p>
             <p>When available, users can start from the app&apos;s account or privacy settings.</p>
@@ -100,12 +133,16 @@ export default function Home() {
             <p>We may update this Privacy Policy when the app, its services, or applicable requirements change. The updated policy will be published on this page with a revised &quot;Last updated&quot; date. Material changes may also be communicated through the app where appropriate.</p>
           </section>
 
-          <section>
+          <section id="contact">
             <h2>15. Contact Us</h2>
             <p>If you have questions or privacy requests, contact:</p>
             <p><strong>Developer:</strong> BonnaDev</p>
+            <p><strong>Support email:</strong>{" "}
+              <a href="mailto:support.bonnadev@gmail.com">support.bonnadev@gmail.com</a>
+            </p>
           </section>
         </article>
+        </div>
       </main>
 
       <footer>© 2026 BonnaDev. RoutineFlow: Daily Planner.</footer>
